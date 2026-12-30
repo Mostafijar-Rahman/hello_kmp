@@ -19,7 +19,6 @@ import androidx.compose.ui.unit.sp
 @Composable
 @Preview
 fun App() {
-    //your ui desisgn st here
     MaterialTheme {
         Column(
             modifier = Modifier.fillMaxSize()
@@ -35,13 +34,4 @@ fun App() {
             )
         }
     }
-
-    //method st here
-
-    /*void myMethod(){
-       //method done
-    }*/
-
-    //method end here
-    
 }
