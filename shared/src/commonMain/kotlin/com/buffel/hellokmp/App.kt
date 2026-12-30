@@ -20,6 +20,7 @@ import androidx.compose.ui.unit.sp
 @Preview
 fun App() {
     //your code start here
+    //method done
     MaterialTheme {
         Column(
             modifier = Modifier.fillMaxSize()
@@ -37,9 +38,7 @@ fun App() {
     }
 
     /*void myMethod(){
-        //this is my method
-        //new code here
-        //myMethod complete
+       //method done
     }*/
     
 }
